@@ -1,0 +1,5 @@
+n = input("Nhập n:")
+list_numbers=n.split(',')
+tuple_numbers=tuple(list_numbers)
+print(list_numbers)
+print(tuple_numbers)

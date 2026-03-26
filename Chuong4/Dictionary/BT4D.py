@@ -1,0 +1,7 @@
+n=int(input("Nhập n:"))
+print("Nhập list a:")
+a=list(map(int,input().split()))
+print("Nhập list b:")
+b=list(map(int,input().split()))
+mydict=dict(zip(a,b))
+print(mydict)
